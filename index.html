@@ -1,1 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Macro Historical Analog Engine</title>
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <style>
+    body { font-family: system-ui, -apple-system, sans-serif; background: #0f172a; color: #e2e8f0; max-width: 960px; margin: 0 auto; padding: 24px; line-height: 1.6; }
+    h1, h2, h3 { color: #38bdf8; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 14px; margin: 20px 0; }
+    .card { background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 16px; }
+    .badge { background: #0284c7; color: #fff; padding: 2px 8px; border-radius: 999px; font-size: 0.8rem; font-weight: 600; }
+    .brief { background: #1e293b; border-left: 4px solid #38bdf8; padding: 20px; border-radius: 8px; margin-top: 24px; }
+    .error { background: #450a0a; border: 1px solid #ef4444; color: #fecaca; padding: 16px; border-radius: 8px; margin-top: 16px; }
+    table { width: 100%; border-collapse: collapse; margin-top: 12px; font-size: 0.9rem; }
+    th, td { border-bottom: 1px solid #334155; padding: 8px; text-align: left; }
+    .meta { color: #94a3b8; font-size: 0.85rem; }
+  </style>
+</head>
+<body>
+  <h1>Macro Historical Analog Engine</h1>
+  <div id="status" class="meta">Loading latest autonomous run...</div>
+  <div id="error-box"></div>
 
+  <h2>Today's Multi-Asset Fingerprint</h2>
+  <div id="snapshot" class="grid"></div>
+
+  <h2>Top Matched Historical Regimes &amp; Forward Outcomes</h2>
+  <div id="analogs" class="grid"></div>
+
+  <h2>AI Historical Synthesis</h2>
+  <div id="synthesis" class="brief">Waiting for data...</div>
+
+  <script>
+    async function loadAnalysis() {
+      try {
+        const res = await fetch('./output/latest_analysis.json?t=' + Date.now());
+        if (!res.ok) {
+          throw new Error(`Could not load output/latest_analysis.json (HTTP ${res.status}). Run your GitHub Action first so this file gets created.`);
+        }
+        const data = await res.json();
+
+        document.getElementById('status').textContent =
+          `Last Autonomous Update: ${new Date(data.updated_utc).toLocaleString()} | Data As Of: ${data.current_snapshot.as_of}`;
+
+        const s = data.current_snapshot;
+        document.getElementById('snapshot').innerHTML = `
+          <div class="card"><strong>S&amp;P 500 (12M)</strong><br>${s.SP500_12m_ret_pct}%</div>
+          <div class="card"><strong>Gold (12M)</strong><br>${s.GOLD_12m_ret_pct}%</div>
+          <div class="card"><strong>WTI Oil (12M)</strong><br>${s.OIL_12m_ret_pct}%</div>
+          <div class="card"><strong>10Y Treasury Yield</strong><br>${s.10Y_Rate_Level}%</div>
+        `;
+
+        document.getElementById('analogs').innerHTML = data.historical_analogs.map(a => {
+          const fmt = (val) => typeof val === 'object'
+            ? `S&P: ${val.SP500_pct}% | Gold: ${val.GOLD_pct}% | Oil: ${val.OIL_pct}%`
+            : val;
+
+          return `
+            <div class="card">
+              <span class="badge">${a.similarity_score}% Match</span>
+              <h3>Era: ${a.date}</h3>
+              <p class="meta">At match: S&amp;P ${a.snapshot_at_match.SP500_12m_ret}%, Gold ${a.snapshot_at_match.GOLD_12m_ret}%, Oil ${a.snapshot_at_match.OIL_12m_ret}%</p>
+              <table>
+                <tr><th>Horizon</th><th>Actual Outcome</th></tr>
+                <tr><td>+1 Year</td><td>${fmt(a.subsequent_outcomes['1Y'])}</td></tr>
+                <tr><td>+5 Years</td><td>${fmt(a.subsequent_outcomes['5Y'])}</td></tr>
+                <tr><td>+10 Years</td><td>${fmt(a.subsequent_outcomes['10Y'])}</td></tr>
+              </table>
+            </div>
+          `;
+        }).join('');
+
+        const mdText = data.ai_synthesis || 'No AI narrative generated yet.';
+        document.getElementById('synthesis').innerHTML = typeof marked !== 'undefined'
+          ? marked.parse(mdText)
+          : `<pre style="white-space: pre-wrap;">${mdText}</pre>`;
+      } catch (err) {
+        document.getElementById('status').textContent = 'Setup incomplete';
+        document.getElementById('error-box').innerHTML = `<div class="error"><strong>Status:</strong> ${err.message}</div>`;
+      }
+    }
+    loadAnalysis();
+  </script>
+</body>
+</html>
