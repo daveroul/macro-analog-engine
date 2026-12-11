@@ -1,0 +1,122 @@
+{
+  "updated_utc": "2026-12-11T20:35:19.459243+00:00",
+  "current_snapshot": {
+    "as_of": "2026-12-31",
+    "SP500_12m_ret_pct": 3.3,
+    "GOLD_12m_ret_pct": -13.8,
+    "OIL_12m_ret_pct": 33.8,
+    "10Y_Rate_Level": 4.88,
+    "Nifty_Latest": 25719.4
+  },
+  "historical_analogs": [
+    {
+      "date": "2022-08",
+      "similarity_score": 67.4,
+      "snapshot_at_match": {
+        "SP500_12m_ret": -12.6,
+        "GOLD_12m_ret": -5.1,
+        "OIL_12m_ret": 30.7,
+        "10Y_Rate_Level": 3.13
+      },
+      "subsequent_outcomes": {
+        "1Y": {
+          "SP500_pct": 14.0,
+          "GOLD_pct": 13.9,
+          "OIL_pct": -6.6
+        },
+        "5Y": "In progress (less than window elapsed)",
+        "10Y": "In progress (less than window elapsed)"
+      }
+    },
+    {
+      "date": "2008-10",
+      "similarity_score": 66.8,
+      "snapshot_at_match": {
+        "SP500_12m_ret": -37.5,
+        "GOLD_12m_ret": -9.5,
+        "OIL_12m_ret": -28.3,
+        "10Y_Rate_Level": 3.97
+      },
+      "subsequent_outcomes": {
+        "1Y": {
+          "SP500_pct": 7.0,
+          "GOLD_pct": 45.0,
+          "OIL_pct": 13.6
+        },
+        "5Y": {
+          "SP500_pct": 81.3,
+          "GOLD_pct": 84.7,
+          "OIL_pct": 42.1
+        },
+        "10Y": {
+          "SP500_pct": 179.9,
+          "GOLD_pct": 69.1,
+          "OIL_pct": -3.7
+        }
+      }
+    },
+    {
+      "date": "2013-06",
+      "similarity_score": 59.4,
+      "snapshot_at_match": {
+        "SP500_12m_ret": 17.9,
+        "GOLD_12m_ret": -23.7,
+        "OIL_12m_ret": 13.7,
+        "10Y_Rate_Level": 2.48
+      },
+      "subsequent_outcomes": {
+        "1Y": {
+          "SP500_pct": 22.0,
+          "GOLD_pct": 8.0,
+          "OIL_pct": 9.1
+        },
+        "5Y": {
+          "SP500_pct": 69.2,
+          "GOLD_pct": 2.2,
+          "OIL_pct": -23.2
+        },
+        "10Y": {
+          "SP500_pct": 177.1,
+          "GOLD_pct": 57.7,
+          "OIL_pct": -26.8
+        }
+      }
+    },
+    {
+      "date": "2018-10",
+      "similarity_score": 59.2,
+      "snapshot_at_match": {
+        "SP500_12m_ret": 5.3,
+        "GOLD_12m_ret": -4.3,
+        "OIL_12m_ret": 20.1,
+        "10Y_Rate_Level": 3.16
+      },
+      "subsequent_outcomes": {
+        "1Y": {
+          "SP500_pct": 12.0,
+          "GOLD_pct": 24.7,
+          "OIL_pct": -17.0
+        },
+        "5Y": {
+          "SP500_pct": 54.7,
+          "GOLD_pct": 64.5,
+          "OIL_pct": 24.1
+        },
+        "10Y": "In progress (less than window elapsed)"
+      }
+    }
+  ],
+  "live_headlines": [
+    "Principal outage: American Express, McCormick warn of ongoing disruptions from 401(k) provider",
+    "Daylight saving push jeopardizes government funding deal",
+    "U.S. naval blockade against Iran could trigger escalation as Tehran runs out of oil revenue",
+    "OpenAI announces GPT-6.3 Astra after lukewarm reception to its previous model",
+    "Fed's Goolsbee worries that inflation is 'getting worse'; Waller presses case for more hikes",
+    "Four takeaways from all-night stock market\u2019s first week",
+    "GQG Partners pares 1% stake in JSW Energy for Rs 713 crore",
+    "Agrum Foods plans to raise Rs 180-200 cr via IPO",
+    "US Stock Market Live Updates: Nasdaq jumps 1% as easing oil, steadier AI stocks halt global sell-off",
+    "Nvidia chip smuggling probe puts Megaspeed in spotlight. 5 things to know about the Singapore firm"
+  ],
+  "ai_synthesis": "### 1. Current Regime Fingerprint (As of December 31, 2026)\n\n*   **S&P 500 (12m return: +3.3%):** Exhibiting subdued, range-bound performance. Live market narratives highlight a fragmented equity landscape\u2014pivoting between relief rallies (e.g., Nasdaq jumping 1% on easing oil/steadier AI stocks) and structural anxieties (e.g., the launch and reception cycles of AI models like GPT-6.3 Astra, alongside novel operational structures like the all-night stock market\u2019s first week). \n*   **Gold (12m return: -13.8%):** Under significant downward pressure, reflecting a lack of immediate safe-haven panic despite severe geopolitical friction.\n*   **Oil (12m return: +33.8%):** Strong inflationary supply-side pulse. This is directly corroborated by live headlines surrounding potential U.S. naval blockades against Iran, supply squeezes, and macroeconomic fears over dwindling oil revenues in Tehran.\n*   **10-Year Treasury Yield (Level: 4.88%):** Persistently elevated. Fixed-income markets are pricing in lingering or reaccelerating price pressures, matching live warnings from Fed officials like Austan Goolsbee (\"inflation is getting worse\") and Christopher Waller pressing the case for further rate hikes.\n*   **Nifty 50 (Latest: 25,719.4):** Indicating robust emerging market participation, with regional micro-activity featuring active capital raising (Agrum Foods IPO) and institutional block deals (GQG Partners/JSW Energy).\n\n---\n\n### 2. Historical Parallels (Why These Eras Match)\n\nThe multi-asset cosine similarity algorithm isolates periods defined by **elevated or rising energy costs, relatively stagnant or correcting equity markets, and hawkish or restrictive monetary policy rate structures**.\n\n#### Analog 1: August 2022 (Similarity: 67.4%)\n*   **Macro Environment:** The post-pandemic inflation shock was peaking, driven by the fallout from Russia\u2019s invasion of Ukraine. Central banks globally were aggressively hiking rates to combat runaway CPI, oil was elevated (+30.7% YoY), and the S&P 500 was deep in a bear market (-12.6% YoY) with the 10-year yield breaking out toward 3.13%.\n*   **Parallel to Today:** Both regimes share a heavy energy-cost burden compounded by major geopolitical confrontations involving key oil-producing nations, forcing central banks to maintain hawkish stances even as growth stumbles.\n\n#### Analog 2: October 2008 (Similarity: 66.8%)\n*   **Macro Environment:** The acute phase of the Global Financial Crisis. While equity markets were crashing (-37.5% YoY), the match score is driven by the structural dislocation and volatility across commodities and rates. \n*   **Parallel to Today:** A shared environment of systemic headline risk and operational market stress\u2014though 2008 featured a demand collapse in oil (-28.3%), whereas today\u2019s oil market is suffering from *supply/geopolitical* shocks rather than a lack of demand. Nonetheless, structural institutional disruptions (such as 401k provider outages or systemic probes today) rhyme with the fragilities exposed in late 2008.\n\n#### Analog 3: June 2013 (Similarity: 59.4%)\n*   **Macro Environment:** The \"Taper Tantrum\" era. The Federal Reserve signaled an eventual wind-down of quantitative easing, causing a sudden spike in bond yields and a sharp sell-off in gold (-23.7% YoY) as capital rotated back toward equities (+17.9% YoY) and steady economic growth.\n*   **Parallel to Today:** Captures the tension of an entrenched high-rate regime (or fears thereof, with Waller pushing for hikes) where fixed-income yields act as a gravitational pull, pressuring non-yielding assets like gold.\n\n#### Analog 4: October 2018 (Similarity: 59.2%)\n*   **Macro Environment:** The \"Quantitative Tightening & Trade War\" regime. The Fed was actively hiking rates (pushing the 10-year to 3.16%), oil was climbing (+20.1% YoY) due to supply constraints and sanctions on Iran, and the S&P 500 had stalled out into a correction by Q4.\n*   **Parallel to Today:** This is one of the closest structural twins to the current setup. 2018 featured a Federal Reserve leaning hawkish against market wishes, rising oil prices driven by Middle Eastern geopolitical tensions, and an equity market struggling to find momentum under the weight of higher borrowing costs.\n\n---\n\n### 3. 1-to-10-Year Historical Playbook\n\nExamining how these matched regimes resolved over subsequent horizons reveals critical historical divergences and convergences:\n\n#### 1-Year Horizon: The Post-Shock Relief Bounce\n*   **Outcomes:** \n    *   *Aug 2022 (+1Y):* S&P 500 +14.0%, Gold +13.9%, Oil -6.6%\n    *   *Oct 2008 (+1Y):* S&P 500 +7.0%, Gold +45.0%, Oil +13.6%\n    *   *Jun 2013 (+1Y):* S&P 500 +22.0%, Gold +8.0%, Oil +9.1%\n    *   *Oct 2018 (+1Y):* S&P 500 +12.0%, Gold +24.7%, Oil -17.0%\n*   **Pattern:** Across almost all analogs, the 1-year forward path was characterized by a **mean-reversion rally in equities** (double-digit gains for the S&P 500) as the immediate fear of runaway inflation or rate hikes was either digested or prompted a central bank pivot. Gold typically recovered strongly once the terminal rate horizon came into view, while oil tended to correct downwards (+1Y) as supply adjustments caught up or demand cooled.\n\n#### 5-Year Horizon: The Macro Regime Divergence\n*   **Outcomes:**\n    *   *Oct 2008 (+5Y):* S&P 500 +81.3%, Gold +84.7%, Oil +42.1%\n    *   *Jun 2013 (+5Y):* S&P 500 +69.2%, Gold +2.2%, Oil -23.2%\n    *   *Oct 2018 (+5Y):* S&P 500 +54.7%, Gold +64.5%, Oil +24.1%\n*   **Pattern:** Over a 5-year window, equity performance remained reliably positive, driven by secular growth trends (such as post-GFC recovery or the 2013-2018 tech/growth expansion). However, asset class divergence widened significantly based on structural commodity dynamics: in secular deflation/disinflation eras (post-2013), commodities lagged severely, whereas in monetary expansion/inflationary eras (post-2008 and post-2018), both equities and gold performed remarkably well in tandem.\n\n#### 10-Year Horizon: Secular Expansion vs. Structural Shifts\n*   **Outcomes:**\n    *   *Oct 2008 (+10Y):* S&P 500 +179.9%, Gold +69.1%, Oil -3.7%\n    *   *Jun 2013 (+10Y):* S&P 500 +177.1%, Gold +57.7%, Oil -26.8%\n*   **Pattern:** Over a full decade, equities proved exceptionally resilient, delivering approximately +180% cumulative returns regardless of the initial turbulence at the matching point. Conversely, oil exhibited long-term secular decay in both the post-2008 and post-2013 decades\u2014highlighting that short-term geopolitical oil shocks often give way to long-term technological and supply substitution. Gold sustained respectable multi-decade structural bids as a hedge against fiat debasement."
+}
