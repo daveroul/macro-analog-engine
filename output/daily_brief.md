@@ -2,57 +2,58 @@
 
 ### 1. Current Regime Fingerprint (As of December 31, 2026)
 
-*   **S&P 500 (12m return: +3.3%):** Exhibiting subdued, range-bound performance. Live market narratives highlight a fragmented equity landscape—pivoting between relief rallies (e.g., Nasdaq jumping 1% on easing oil/steadier AI stocks) and structural anxieties (e.g., the launch and reception cycles of AI models like GPT-6.3 Astra, alongside novel operational structures like the all-night stock market’s first week). 
-*   **Gold (12m return: -13.8%):** Under significant downward pressure, reflecting a lack of immediate safe-haven panic despite severe geopolitical friction.
-*   **Oil (12m return: +33.8%):** Strong inflationary supply-side pulse. This is directly corroborated by live headlines surrounding potential U.S. naval blockades against Iran, supply squeezes, and macroeconomic fears over dwindling oil revenues in Tehran.
-*   **10-Year Treasury Yield (Level: 4.88%):** Persistently elevated. Fixed-income markets are pricing in lingering or reaccelerating price pressures, matching live warnings from Fed officials like Austan Goolsbee ("inflation is getting worse") and Christopher Waller pressing the case for further rate hikes.
-*   **Nifty 50 (Latest: 25,719.4):** Indicating robust emerging market participation, with regional micro-activity featuring active capital raising (Agrum Foods IPO) and institutional block deals (GQG Partners/JSW Energy).
+*   **S&P 500 (12m return: +3.2%):** Equities are treading water, reflecting a sluggish or consolidating market structure rather than an aggressive bull expansion or a systemic panic. Headlines concerning 24/7 all-night stock market trading structures and shifting AI sentiment (e.g., OpenAI's GPT-6.3 Astra launch) underscore a tech sector in transition.
+*   **Gold (12m return: -13.8%):** Precious metals are under noticeable downward pressure, indicating a lack of immediate safe-haven panic despite severe geopolitical friction.
+*   **Oil (12m return: +34.2%):** Energy is experiencing significant supply-side or geopolitical stress, matching live headlines concerning U.S.–Iran naval blockades and constrained oil revenues in Tehran.
+*   **10-Year Treasury Yield (4.88%):** Elevated nominal yields underscore ongoing hawkish central bank concerns—parodied by Fed officials split between sticky inflation fears (Goolsbee) and pressures for further tightening (Waller).
+*   **Global Integration (Nifty at 25,719.4):** Emerging market anchors like India continue to demonstrate domestic corporate liquidity and structural capital raising (e.g., Agrum Foods IPO, JSW Energy stake reallocations), interacting with global macro cross-currents.
 
 ---
 
 ### 2. Historical Parallels (Why These Eras Match)
 
-The multi-asset cosine similarity algorithm isolates periods defined by **elevated or rising energy costs, relatively stagnant or correcting equity markets, and hawkish or restrictive monetary policy rate structures**.
+The multi-asset cosine similarity algorithm isolates periods defined by **moderating equities, declining gold, surging energy, and climbing/elevated yields.** 
 
-#### Analog 1: August 2022 (Similarity: 67.4%)
-*   **Macro Environment:** The post-pandemic inflation shock was peaking, driven by the fallout from Russia’s invasion of Ukraine. Central banks globally were aggressively hiking rates to combat runaway CPI, oil was elevated (+30.7% YoY), and the S&P 500 was deep in a bear market (-12.6% YoY) with the 10-year yield breaking out toward 3.13%.
-*   **Parallel to Today:** Both regimes share a heavy energy-cost burden compounded by major geopolitical confrontations involving key oil-producing nations, forcing central banks to maintain hawkish stances even as growth stumbles.
+#### A. August 2022 (Similarity Score: 67.6%)
+*   **Macro Match:** In late summer 2022, the S&P 500 was down 12.6% over the prior year, gold was modestly soft (-5.1%), oil was up sharply (+30.7%) in the wake of the initial European energy shock following Russia's invasion of Ukraine, and 10-year yields were breaking out toward 3.13%. 
+*   **Geopolitical/Economic Driver:** Central banks were aggressively hiking rates to combat post-pandemic inflation while energy markets were weaponized. 
+*   **Today's Echo:** Today’s environment mirrors this via acute geopolitical supply risks (U.S. naval blockades/Iran vs. 2022 Russian gas restrictions) and central bank hawkishness grappling with stubborn inflation prints.
 
-#### Analog 2: October 2008 (Similarity: 66.8%)
-*   **Macro Environment:** The acute phase of the Global Financial Crisis. While equity markets were crashing (-37.5% YoY), the match score is driven by the structural dislocation and volatility across commodities and rates. 
-*   **Parallel to Today:** A shared environment of systemic headline risk and operational market stress—though 2008 featured a demand collapse in oil (-28.3%), whereas today’s oil market is suffering from *supply/geopolitical* shocks rather than a lack of demand. Nonetheless, structural institutional disruptions (such as 401k provider outages or systemic probes today) rhyme with the fragilities exposed in late 2008.
+#### B. October 2008 (Similarity Score: 66.8%)
+*   **Macro Match:** A deep equity drawdown (-37.5%) paired with contracting oil (-28.3%) and retreating gold (-9.5%) as systemic liquidity was sucked out of all asset classes, though 10-year yields remained anchored near 3.97%. 
+*   **Geopolitical/Economic Driver:** The Global Financial Crisis peak, characterized by forced deleveraging, institutional credit freezes, and sudden demand destruction.
+*   **Today's Echo:** While today’s equities are not crashing at 2008 velocity, the structural disruptions—such as operational infrastructure stress (the modern Principal 401(k) provider outage echoing back-office clearing fears of 2008)—and severe volatility spikes create a statistical resonance in cross-asset correlation matrices.
 
-#### Analog 3: June 2013 (Similarity: 59.4%)
-*   **Macro Environment:** The "Taper Tantrum" era. The Federal Reserve signaled an eventual wind-down of quantitative easing, causing a sudden spike in bond yields and a sharp sell-off in gold (-23.7% YoY) as capital rotated back toward equities (+17.9% YoY) and steady economic growth.
-*   **Parallel to Today:** Captures the tension of an entrenched high-rate regime (or fears thereof, with Waller pushing for hikes) where fixed-income yields act as a gravitational pull, pressuring non-yielding assets like gold.
+#### C. June 2013 (Similarity Score: 59.4%)
+*   **Macro Match:** Equities were recovering robustly (+17.9%), but gold was suffering a brutal bear liquidation (-23.7%), oil was grinding higher (+13.7%), and 10-year yields were pressing upward.
+*   **Geopolitical/Economic Driver:** The "Taper Tantrum" era, where the Federal Reserve first signaled an end to quantitative easing, causing a sudden spike in yields and a rotation out of commodity safe havens like gold into risk assets.
+*   **Today's Echo:** The persistent anxiety over Fed rate paths (Waller's calls for more hikes) and high baseline yields (approaching 5%) evoke the structural yield recalibration seen in mid-2013.
 
-#### Analog 4: October 2018 (Similarity: 59.2%)
-*   **Macro Environment:** The "Quantitative Tightening & Trade War" regime. The Fed was actively hiking rates (pushing the 10-year to 3.16%), oil was climbing (+20.1% YoY) due to supply constraints and sanctions on Iran, and the S&P 500 had stalled out into a correction by Q4.
-*   **Parallel to Today:** This is one of the closest structural twins to the current setup. 2018 featured a Federal Reserve leaning hawkish against market wishes, rising oil prices driven by Middle Eastern geopolitical tensions, and an equity market struggling to find momentum under the weight of higher borrowing costs.
+#### D. October 2018 (Similarity Score: 59.3%)
+*   **Macro Match:** Modest equity gains (+5.3%), soft gold (-4.3%), rising oil (+20.1%), and 10-year yields stabilizing around 3.16%.
+*   **Geopolitical/Economic Driver:** The "Quantitative Tightening" and trade war era, where the Fed attempted to normalize balance sheets while oil prices spiked due to supply restrictions on Iran.
+*   **Today's Echo:** The 2018 Iran oil sanctions precedent maps almost identically to today's naval blockade headlines, forcing energy higher while equity markets exhibit fatigue under restrictive monetary policy.
 
 ---
 
 ### 3. 1-to-10-Year Historical Playbook
 
-Examining how these matched regimes resolved over subsequent horizons reveals critical historical divergences and convergences:
+Analyzing how these analog environments resolved over subsequent horizons reveals distinct macroeconomic trajectories:
 
-#### 1-Year Horizon: The Post-Shock Relief Bounce
-*   **Outcomes:** 
-    *   *Aug 2022 (+1Y):* S&P 500 +14.0%, Gold +13.9%, Oil -6.6%
-    *   *Oct 2008 (+1Y):* S&P 500 +7.0%, Gold +45.0%, Oil +13.6%
-    *   *Jun 2013 (+1Y):* S&P 500 +22.0%, Gold +8.0%, Oil +9.1%
-    *   *Oct 2018 (+1Y):* S&P 500 +12.0%, Gold +24.7%, Oil -17.0%
-*   **Pattern:** Across almost all analogs, the 1-year forward path was characterized by a **mean-reversion rally in equities** (double-digit gains for the S&P 500) as the immediate fear of runaway inflation or rate hikes was either digested or prompted a central bank pivot. Gold typically recovered strongly once the terminal rate horizon came into view, while oil tended to correct downwards (+1Y) as supply adjustments caught up or demand cooled.
+*   **The 1-Year Horizon (The Post-Shock Relief / Rebound):**
+    *   *August 2022:* S&P 500 rebounded **+14.0%**, gold climbed **+13.9%**, and oil corrected **-6.6%**. 
+    *   *October 2008:* S&P 500 posted a **+7.0%** recovery, gold soared **+45.0%** as unconventional monetary easing kicked in, and oil recovered **+13.6%**.
+    *   *June 2013:* S&P 500 extended gains by **+22.0%**, gold eked out **+8.0%**, and oil rose **+9.1%**.
+    *   *October 2018:* S&P 500 gained **+12.0%**, gold rallied **+24.7%**, and oil dropped **-17.0%**.
+    *   *Takeaway:* Across nearly all analogs, once the cross-asset friction (oil shocks or yield spikes) peaked, **equities posted positive 1-year forward returns**, and **gold tended to find a aggressive secondary bid** once the deflationary/rate-hiking panic subsided.
 
-#### 5-Year Horizon: The Macro Regime Divergence
-*   **Outcomes:**
-    *   *Oct 2008 (+5Y):* S&P 500 +81.3%, Gold +84.7%, Oil +42.1%
-    *   *Jun 2013 (+5Y):* S&P 500 +69.2%, Gold +2.2%, Oil -23.2%
-    *   *Oct 2018 (+5Y):* S&P 500 +54.7%, Gold +64.5%, Oil +24.1%
-*   **Pattern:** Over a 5-year window, equity performance remained reliably positive, driven by secular growth trends (such as post-GFC recovery or the 2013-2018 tech/growth expansion). However, asset class divergence widened significantly based on structural commodity dynamics: in secular deflation/disinflation eras (post-2013), commodities lagged severely, whereas in monetary expansion/inflationary eras (post-2008 and post-2018), both equities and gold performed remarkably well in tandem.
+*   **The 5-Year Horizon (Secular Divergence):**
+    *   *October 2008:* S&P 500 advanced **+81.3%**, gold surged **+84.7%**, and oil gained **+42.1%**. (The post-GFC reflation trade).
+    *   *June 2013:* S&P 500 compounded heavily at **+69.2%**, while gold stagnated (**+2.2%**) and oil experienced a structural secular collapse (**-23.2%** due to the U.S. shale revolution).
+    *   *October 2018:* S&P 500 grew **+54.7%**, and gold performed exceptionally well (**+64.5%**), driven by pandemic-era monetary expansion.
+    *   *Takeaway:* Over a 5-year window, equity structural growth re-asserted itself. However, the fate of commodities split wildly: gold thrived in liquidity-heavy regimes (2008, 2018), while oil suffered structurally when technological supply shifts (shale) intervened (post-2013).
 
-#### 10-Year Horizon: Secular Expansion vs. Structural Shifts
-*   **Outcomes:**
-    *   *Oct 2008 (+10Y):* S&P 500 +179.9%, Gold +69.1%, Oil -3.7%
-    *   *Jun 2013 (+10Y):* S&P 500 +177.1%, Gold +57.7%, Oil -26.8%
-*   **Pattern:** Over a full decade, equities proved exceptionally resilient, delivering approximately +180% cumulative returns regardless of the initial turbulence at the matching point. Conversely, oil exhibited long-term secular decay in both the post-2008 and post-2013 decades—highlighting that short-term geopolitical oil shocks often give way to long-term technological and supply substitution. Gold sustained respectable multi-decade structural bids as a hedge against fiat debasement.
+*   **The 10-Year Horizon (The Long-Term Macro Regime):**
+    *   *October 2008:* S&P 500 compounded to a massive **+179.9%**, gold held strong at **+69.1%**, but oil turned negative (**-3.7%**), reflecting the ultimate death of the 2000s supercycle.
+    *   *June 2013:* S&P 500 rewarded long-term equity holders with **+177.1%**, gold managed **+57.7%**, and oil secularly decayed further to **-26.8%**.
+    *   *Takeaway:* Over a 10-year span, equities proved to be the ultimate inflation- and disruption-absorber, delivering triple-digit nominal gains regardless of the initial energy shock or rate-hiking cycle. Conversely, raw commodities (oil) proved structurally mean-reverting over the long term, whereas gold retained monetary premium value.
