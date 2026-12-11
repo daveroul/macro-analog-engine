@@ -1,0 +1,7 @@
+yfinance
+pandas
+numpy
+scikit-learn
+feedparser
+google-genai
+pyarrow
