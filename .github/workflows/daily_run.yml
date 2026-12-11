@@ -1,0 +1,39 @@
+name: Daily Macro Analog Engine
+
+on:
+  schedule:
+    # Runs daily at 01:30 UTC (07:00 AM IST) after US & Asian closes settle
+    - cron: "30 1 * * *"
+  workflow_dispatch: # Allows manual 1-click test runs in GitHub UI
+
+permissions:
+  contents: write
+
+jobs:
+  analyze:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+          cache: "pip"
+
+      - name: Install dependencies
+        run: pip install -r requirements.txt
+
+      - name: Run pattern recognition & LLM synthesis
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+        run: python analyzer.py
+
+      - name: Commit updated data & analysis
+        run: |
+          git config user.name "MacroAnalogBot"
+          git config user.email "bot@users.noreply.github.com"
+          git add data/ output/
+          git diff --quiet && git diff --staged --quiet || git commit -m "Auto-update macro analog analysis ($(date -u +'%Y-%m-%d'))"
+          git push
