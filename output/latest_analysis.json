@@ -1,17 +1,17 @@
 {
-  "updated_utc": "2026-12-17T07:31:13.869347+00:00",
+  "updated_utc": "2026-12-18T06:54:39.877048+00:00",
   "current_snapshot": {
     "as_of": "2026-12-31",
-    "SP500_12m_ret_pct": 1.9,
-    "GOLD_12m_ret_pct": -14.7,
-    "OIL_12m_ret_pct": 39.3,
-    "10Y_Rate_Level": 4.89,
-    "Nifty_Latest": 25630.2
+    "SP500_12m_ret_pct": 5.1,
+    "GOLD_12m_ret_pct": -14.9,
+    "OIL_12m_ret_pct": 40.4,
+    "10Y_Rate_Level": 4.97,
+    "Nifty_Latest": 25735.5
   },
   "historical_analogs": [
     {
       "date": "2022-08",
-      "similarity_score": 69.5,
+      "similarity_score": 67.8,
       "snapshot_at_match": {
         "SP500_12m_ret": -12.6,
         "GOLD_12m_ret": -5.1,
@@ -29,29 +29,29 @@
       }
     },
     {
-      "date": "2008-10",
-      "similarity_score": 68.0,
+      "date": "2013-06",
+      "similarity_score": 66.9,
       "snapshot_at_match": {
-        "SP500_12m_ret": -37.5,
-        "GOLD_12m_ret": -9.5,
-        "OIL_12m_ret": -28.3,
-        "10Y_Rate_Level": 3.97
+        "SP500_12m_ret": 17.9,
+        "GOLD_12m_ret": -23.7,
+        "OIL_12m_ret": 13.7,
+        "10Y_Rate_Level": 2.48
       },
       "subsequent_outcomes": {
         "1Y": {
-          "SP500_pct": 7.0,
-          "GOLD_pct": 45.0,
-          "OIL_pct": 13.6
+          "SP500_pct": 22.0,
+          "GOLD_pct": 8.0,
+          "OIL_pct": 9.1
         },
         "5Y": {
-          "SP500_pct": 81.3,
-          "GOLD_pct": 84.7,
-          "OIL_pct": 42.1
+          "SP500_pct": 69.2,
+          "GOLD_pct": 2.2,
+          "OIL_pct": -23.2
         },
         "10Y": {
-          "SP500_pct": 179.9,
-          "GOLD_pct": 69.1,
-          "OIL_pct": -3.7
+          "SP500_pct": 177.1,
+          "GOLD_pct": 57.7,
+          "OIL_pct": -26.8
         }
       }
     },
@@ -79,44 +79,44 @@
       }
     },
     {
-      "date": "2013-06",
-      "similarity_score": 60.2,
+      "date": "2008-10",
+      "similarity_score": 58.3,
       "snapshot_at_match": {
-        "SP500_12m_ret": 17.9,
-        "GOLD_12m_ret": -23.7,
-        "OIL_12m_ret": 13.7,
-        "10Y_Rate_Level": 2.48
+        "SP500_12m_ret": -37.5,
+        "GOLD_12m_ret": -9.5,
+        "OIL_12m_ret": -28.3,
+        "10Y_Rate_Level": 3.97
       },
       "subsequent_outcomes": {
         "1Y": {
-          "SP500_pct": 22.0,
-          "GOLD_pct": 8.0,
-          "OIL_pct": 9.1
+          "SP500_pct": 7.0,
+          "GOLD_pct": 45.0,
+          "OIL_pct": 13.6
         },
         "5Y": {
-          "SP500_pct": 69.2,
-          "GOLD_pct": 2.2,
-          "OIL_pct": -23.2
+          "SP500_pct": 81.3,
+          "GOLD_pct": 84.7,
+          "OIL_pct": 42.1
         },
         "10Y": {
-          "SP500_pct": 177.1,
-          "GOLD_pct": 57.7,
-          "OIL_pct": -26.8
+          "SP500_pct": 179.9,
+          "GOLD_pct": 69.1,
+          "OIL_pct": -3.7
         }
       }
     }
   ],
   "live_headlines": [
-    "U.S. and South Korean officials reject claims Washington wanted a piece of Samsung",
-    "Senate passes bill banning Chinese automakers in U.S. through at least 2042",
-    "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes",
-    "Wall Street is growing wary of AI debt. Here\u2019s what it will still finance",
-    "Small businesses are betting against their own losses. Here\u2019s how it could pay off",
-    "SanDisk stock jumps 12%: What's driving the rally and where could shares be headed next?",
-    "India bonds slip as Brent surges 5.5% in two sessions, fans inflation worries",
-    "Rupee falls 28 paise to 92.41 against US dollar in early trade",
-    "Micron stock surges on expanded Apple deal ahead of earnings",
-    "Rs 1.17 lakh crore wipeout! TCS, Adani Green, among top 10 biggest wealth eroders in 5 years"
+    "'That's not nice': Six takeaways from Howard Lutnick going on defense before Senate panel",
+    "Why South Korea\u2019s central bank is staring at a potential strike for the first time in 76 years",
+    "Micron beats on earnings as revenue more than quadruples. Stock still drops",
+    "CD sales are surging \u2014 here's why Gen Z are driving a physical music revival",
+    "Japan raises rates to fresh 31-year high as core inflation surges to highest in a year",
+    "India bonds sink further on oil spike, supply glut",
+    "Multibagger IPOs: 11 stocks deliver up to 200% gains in 2026; do you own any?",
+    "Sumitomo Chemical India among 4 stocks showing RSI Trending Up",
+    "Why did BlackBerry stock fall in after-hours trading despite earnings beat?",
+    "Rupee rises 12 paise to 92.15 against US dollar in early trade"
   ],
-  "ai_synthesis": "As a quantitative macro historian, I must emphasize at the outset: history rhymes rather than repeats, and statistical similarity in multi-asset space measures vector alignment, not a deterministic destiny. \n\nBelow is a structural analysis of today\u2019s regime as of December 31, 2026, paired against its closest historical analogs and their subsequent multi-year paths.\n\n---\n\n### 1. Current Regime Fingerprint (As of December 2026)\n* **S&P 500 (12m return: +1.9%):** Equities are treading water, flat-lining over a trailing twelve-month period after digesting shifting valuations and macro crosscurrents.\n* **Gold (12m return: -14.7%):** Precious metals are facing a sharp downward correction, underperforming despite global uncertainties, likely pressured by high real yields.\n* **Oil (12m return: +39.3%):** Energy is experiencing significant bullish momentum, pointing to supply constraints, geopolitical friction, or robust demand shocks.\n* **10Y Rate Level (4.89%):** Benchmark long-term yields remain elevated near the 5% handle, keeping the cost of capital restrictive for sovereigns, corporates, and consumers.\n* **Nifty Latest (25,630.2):** Emerging market high-beta anchors like India are navigating strong commodity headwinds (e.g., surging Brent crude driving inflation fears and currency depreciation toward 92.41 against the dollar).\n\n---\n\n### 2. Historical Parallels (Why These Eras Match)\n\nThe multi-asset cosine similarity engine identifies four primary historical periods that mirror today's blend of high interest rates, firm or rebounding oil prices, and subdued or correcting equity and gold performances.\n\n#### A. August 2022 (Similarity: 69.5%)\n* **The Match:** S&P 500 down (-12.6%), Gold down (-5.1%), Oil surging (+30.7%), and 10Y rates breaking higher (~3.13%\u2014elevated for that post-pandemic cycle).\n* **Drivers & Context:** The global economy was grappling with the inflationary shock of the Russia-Ukraine war, aggressive Federal Reserve rate-hike cycles to tame multi-decade high inflation, and surging energy costs.\n* **Today's Parallel:** We see striking structural parallels in energy market vulnerability (Brent surges driving import-dependent EM inflation, like India) and central banks keeping policy tight, alongside industrial protectionism (e.g., bans on Chinese automakers, tech supply-chain decoupling).\n\n#### B. October 2008 (Similarity: 68.0%)\n* **The Match:** S&P 500 down deeply (-37.5%), Gold and Oil pulling back from prior peaks, and 10Y rates near 3.97%.\n* **Drivers & Context:** The peak of the Global Financial Crisis. Liquidity was evaporating, risk assets were violently repricing, and systemic credit stress was rippling through Wall Street.\n* **Today's Parallel:** While today\u2019s S&P 500 is not in a freefall (-12m return is flat rather than down 37%), the *structural anxieties* over debt\u2014specifically Wall Street growing wary of AI-related debt build-up and capital expenditure bloat\u2014echo the credit-market introspection of late 2008, even if the macroeconomic plumbing is structurally sounder today.\n\n#### C. October 2018 (Similarity: 61.6%)\n* **The Match:** S&P 500 modest (+5.3%), Gold soft (-4.3%), Oil strong (+20.1%), 10Y rates at 3.16%.\n* **Drivers & Context:** The \"Quantitative Tightening\" and trade war era under the Trump administration. The Fed was hiking rates, causing \"brisket-flat\" equity markets in late 2018 before a fourth-quarter market tantrum forced a pivot.\n* **Today's Parallel:** Geopolitical trade friction and industrial policy are front and center. The U.S. passing bills banning Chinese automakers and legislative posturing over tech conglomerates mirror the 2018 trade war flashpoints.\n\n#### D. June 2013 (Similarity: 60.2%)\n* **The Match:** S&P 500 strong (+17.9%), Gold correcting hard (-23.7%), Oil firm (+13.7%), and 10Y rates at 2.48%.\n* **Drivers & Context:** The \"Taper Tantrum.\" Ben Bernanke signaled the eventual wind-down of quantitative easing, causing a sharp spike in bond yields and a devastating rout in gold, while U.S. equities continued a secular bull run.\n* **Today's Parallel:** The normalization of interest rates toward higher structural floors (today at 4.89%) and global central banks attempting to synchronize tightening or high-for-longer stances away from pandemic-era monetary stimulus.\n\n---\n\n### 3. 1-to-10-Year Historical Playbook\n\nExamining how these analogs performed over subsequent horizons reveals recurring macroeconomic themes:\n\n* **The 1-Year Horizon (Relief and Rebound):**\n  * Across almost all matched analogs, the 1-year forward path for equities was **positive and robust** (Aug 2022: +14.0%; Oct 2008: +7.0%; Oct 2018: +12.0%; Jun 2013: +22.0%). \n  * Gold also tended to recover strongly over the 1-year mark once initial rate-hike or liquidity panics cleared (notably +45.0% post-Oct 2008 and +24.7% post-Oct 2018). \n  * Oil, however, showed divergent 1-year paths, often correcting downwards (-6.6% to -17.0%) after an initial spike as supply adjusted or demand slowed.\n\n* **The 5-Year Horizon (Secular Divergence):**\n  * When looking out 5 years (available for 2008, 2018, and 2013), equities delivered massive cumulative gains (**+54.7% to +81.3%**). This highlights that entering periods of high yields and geopolitical friction often provided attractive multi-year accumulation windows for broad indexes like the S&P 500.\n  * Gold maintained strong 5-year performance in crisis/inflationary analogs (+84.7% post-2008, +64.5% post-2018), but stagnated in structural growth environments (+2.2% post-2013).\n\n* **The 10Y Horizon (The Long Cycle):**\n  * Looking out a full decade (available for 2008 and 2013), equities compounded enormously (**+177.1% to +179.9%**), completely looking past the initial macroeconomic headwinds, rate anxieties, and sectoral credit worries of the match dates. \n  * Conversely, commodities like oil suffered structural secular decay over 10-year horizons (-3.7% post-2008, -26.8% post-2013), undermined by technological shifts, shale revolutions, and alternative energy adoption\u2014a cautionary tale for today\u2019s energy bulls amidst rising AI-driven power demands and energy transition pressures."
+  "ai_synthesis": "### 1. Current Regime Fingerprint (As of December 31, 2026)\n\nThe quantitative macro fingerprint at the close of 2026 exhibits a classic late-cycle or supply-shock hybridization:\n*   **Equities (S&P 500 / Nifty 25,735):** Modest momentum. The S&P 500 is up 5.1% over the trailing 12 months, reflecting a market digesting prior adjustments rather than screaming a secular bull or plunging into a liquidity crisis. Emerging markets like India (Nifty) continue to show structural resilience despite peripheral headwinds.\n*   **Commodities & Energy (Oil +40.4%, Gold -14.9%):** A sharp divergence. Crude oil is surging aggressively (+40.4%), acting as a primary macro stressor. Conversely, gold is under pressure (-14.9%), eschewing its traditional immediate safe-haven status, likely suppressed by high real interest rates and dollar strength.\n*   **Fixed Income (10-Year Treasury at 4.97%):** Sticky, elevated yields approaching the psychological 5% threshold. This structural cost of capital mirrors the \"higher-for-longer\" regime anxieties, reinforced by global monetary tightening impulses (e.g., Japan raising rates to 31-year highs).\n\n---\n\n### 2. Historical Parallels & Narrative Analogues\n\nOur multi-asset cosine similarity engine identifies four periods that rhyme with today's configuration, driven by the intersecting forces of energy shocks, monetary policy transitions, and asset-price digestion:\n\n#### A. August 2022 (Similarity: 67.8%)\n*   **The Era:** The post-pandemic inflationary spike colliding with aggressive Federal Reserve tightening. Oil was elevated (+30.7%) due to the initial fallout of the Russia-Ukraine conflict, and yields were breaking out, forcing equities into a corrective posture (-12.6%).\n*   **Today's Echo:** Current headlines featuring surging oil prices punishing bond markets (e.g., India bonds sinking on supply gluts and oil spikes) alongside stubborn rate pressures mirror the mid-2022 energy-inflation anxiety.\n\n#### B. June 2013 (Similarity: 66.9%)\n*   **The Era:** The \"Taper Tantrum\" epoch. The global economy was digesting the looming withdrawal of Fed quantitative easing. Equities were grinding higher (+17.9%), gold was enduring a brutal liquidation (-23.7%), and energy was stable-to-firm.\n*   **Today's Echo:** The structural repricing of interest rates and central bank policy shifts globally (such as South Korea facing labor unrest over monetary stances and Japan hitting multi-decade rate highs) share DNA with the structural policy anxiety of 2013.\n\n#### C. October 2018 (Similarity: 61.1%)\n*   **The Era:** The Fed's \"quantitative tightening\" and rate-hiking cycle that Chairman Jerome Powell famously quipped was \"a long way from neutral.\" Oil was rallying hard (+20.1%) before peaking and rolling over, while equities sat flat (+5.3%) amid growth-scare crosscurrents.\n*   **Today's Echo:** High benchmark rates (near 5%) combined with corporate crosscurrents\u2014where even strong earnings beats (e.g., Micron, BlackBerry) fail to placate equity markets\u2014resemble the late-cycle fatigue of late 2018.\n\n#### D. October 2008 (Similarity: 58.3%)\n*   **The Era:** The teeth of the Global Financial Crisis. While the overall macro volatility score is captured here via asset dispersion, note that today's *directionals* differ significantly (today's oil is surging, whereas 2008 oil was crashing; today's S&P is positive, whereas 2008 was in freefall). \n*   **Today's Echo:** Serves as a statistical baseline for high cross-asset volatility and stress in the international plumbing (currency adjustments like the Rupee at 92.15, global central bank strain), even if the fundamental economic shock today is inflationary rather than deflationary/credit-driven.\n\n---\n\n### 3. 1-to-10-Year Historical Playbook\n\nExamining how these historical analogs unfolded over subsequent horizons provides a probabilistic map rather than a deterministic forecast:\n\n*   **The 1-Year Horizon (Relief and Mean Reversion):**\n    *   *August 2022:* S&P 500 bounced **+14.0%**, Gold rose **+13.9%**, and Oil fell **-6.6%**.\n    *   *June 2013:* S&P 500 surged **+22.0%**, Gold recovered **+8.0%**, and Oil gained **+9.1%**.\n    *   *October 2018:* S&P 500 gained **+12.0%**, Gold rallied **+24.7%**, and Oil dropped **-17.0%**.\n    *   *October 2008:* S&P 500 rebounded **+7.0%**, Gold skyrocketed **+45.0%**, and Oil climbed **+13.6%**.\n    *   *Takeaway:* Across nearly all analogs, the 1-year forward path was characterized by a sharp *mean reversion* in oil (as supply shocks faded or demand adjusted) and robust double-digit recoveries or continuations in equities, as the market successfully digested the elevated rate plateau.\n\n*   **The 5-Year Horizon (Structural Growth vs. Commodity Divergence):**\n    *   *June 2013:* S&P 500 compounded to **+69.2%**, Gold managed a modest **+2.2%**, while Oil cratered **-23.2%**.\n    *   *October 2018:* S&P 500 grew **+54.7%**, Gold excelled with a **+64.5%** gain, and Oil recovered to **+24.1%**.\n    *   *October 2008:* S&P 500 surged **+81.3%** (post-GFC recovery), Gold returned **+84.7%**, and Oil rose **+42.1%**.\n    *   *Takeaway:* Over a 5-year medium term, equities consistently rewarded patient capital as earnings growth decoupled from initial rate shocks. Gold's performance bifurcated depending on whether structural fiat devaluation concerns persisted (e.g., post-2008/2018) or stagnated (post-2013).\n\n*   **The 10-Year Horizon (The Secular Horizon):**\n    *   *June 2013:* S&P 500 delivered a massive **+177.1%**, Gold advanced **+57.7%**, and Oil secularly declined **-26.8%** (shale revolution era).\n    *   *October 2008:* S&P 500 achieved **+179.9%**, Gold returned **+69.1%**, and Oil dropped **-3.7%**.\n    *   *Takeaway:* Over the decade-long horizon, short-term rate levels (like the 4.97% 10-year yield today) and energy spikes matter far less than structural technological shifts and productivity growth. Equities ultimately overpowered macro headwinds, while fossil fuels faced secular substitution pressures over 10-year windows."
 }
